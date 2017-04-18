@@ -1,6 +1,5 @@
 原文链接http://tflearn.org/tutorials/quickstart.html
 
-（在谷歌翻译基础上修改）
 
 在本教程中，您将学习使用TFLearn和TensorFlow来估计泰坦尼克号乘客使用其个人信息（如性别，年龄等）的幸存机会。 为了解决这个经典机器学习任务，我们要构建一个深层神经网络分类器。
 
