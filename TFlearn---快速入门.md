@@ -1,5 +1,3 @@
-# TFLearn - 快速入门
-
 原文链接http://tflearn.org/tutorials/quickstart.html
 
 （在谷歌翻译基础上修改）
