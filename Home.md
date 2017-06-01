@@ -1,1 +1,1 @@
-[TFLearn快速入门](TFlearn_Quickstart_CN)
+[TFLearn快速入门](../TFlearn---快速入门)
