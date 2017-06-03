@@ -1,0 +1,151 @@
+# 在Windows上安装TensorFlow
+
+本指南介绍如何在Windows上安装TensorFlow。
+
+## 确定哪个TensorFlow要安装
+
+您必须选择以下类型的TensorFlow之一来安装：
+
+  * **CPU 版本的TensorFlow** 。 如果您的系统没有NVIDIA®GPU，则必须安装此版本。 请注意，此版本的TensorFlow通常会更容易安装（通常在5或10分钟内），因此即使您有NVIDIA GPU，我们建议先安装此版本。
+  * **带GPU支持的TensorFlow**. TensorFlow程序通常在GPU上比在CPU上运行得更快。 因此，如果您的系统具有满足以下所示先决条件的NVIDIA®GPU，并且您需要运行性能关键型应用程序，则应最终安装此版本。
+
+### 运行带GPU支持的TensorFlow的要求
+
+如果您使用本指南介绍的机制之一来安装具有GPU支持的TensorFlow，则系统上必须安装以下NVIDIA软件：
+
+* CUDA®Toolkit 8.0。 有关详细信息，请参阅NVIDIA的文档确保将相关的Cuda %PATH%附加到%PATH%环境变量中，如NVIDIA文档所述。
+* 与CUDA Toolkit 8.0相关的NVIDIA驱动程序。
+* cuDNN v5.1。 有关详细信息，请参阅NVIDIA的文档 。 请注意，cuDNN通常安装在与其他CUDA DLL不同的位置。 确保将您安装cuDNN DLL的目录添加到%PATH%环境变量中。
+* 具有CUDA Compute Capability 3.0或更高版本的GPU卡。 有关支持的GPU卡的列表，请参阅NVIDIA文档 。
+
+如果您有较早版本的上述软件包，请升级到指定的版本。
+
+## 确定如何安装TensorFlow
+
+您必须选择安装TensorFlow的机制。 支持的选择如下：
+
+ * "native" pip
+ * Anaconda
+Native pip将TensorFlow直接安装在您的系统上，而不需要通过虚拟环境。 由于pip本地安装没有封闭在单独的容器中，pip安装可能会干扰
+系统上的其他基于Python的安装。 但是，如果你了解pip和你的Python环境，一个pip安装通常只需要一个命令！ 此外，如果你安装pip，用户可以从任何目录运行TensorFlow程序。
+
+在Anaconda中，您可以使用conda创建虚拟环境。但是，在Anaconda内部，我们建议您使用`pip install`命令安装TensorFlow，而不是`conda install`命令。
+
+**注意: ** conda包是基于社区支持的，非tensorflow官方正式支持。也就是说，TensorFlow团队既不测试也不维护这个conda包。使用该包，您须自行承担风险。
+
+## 使用pip安装
+
+如果您的计算机上未安装以下版本的Python，请先安装：
+
+   * [Python 3.5.x from python.org]（https://www.python.org/downloads/release/python-352/）
+
+在Windows上TensorFlow只支持的3.5.x版本的Python。请注意，Python 3.5.x附带pip3程序包管理器，它将用于安装TensorFlow。
+
+要安装TensorFlow，请启动终端。 然后在该终端中执行相应的<tt> pip3 install </tt>命令。 安装CPU版本的TensorFlow，输入以下命令：
+
+<pre> C：\> <b> pip3 install --upgrade tensorflow </b> </pre>
+
+要安装GPU版本的TensorFlow，请输入以下命令：
+
+<pre> C：\> <b> pip3 install --upgrade tensorflow-gpu </b> </pre>
+
+## 使用Anaconda安装
+
+** Anaconda安装是社区支持的，TensorFlow没有正式支持。 **
+
+采取以下步骤在Anaconda环境中安装TensorFlow：
+
+  1.按照[Anaconda下载网站](https://www.continuum.io/downloads) 说明进行操作，下载并安装Anaconda。
+
+  2.执行以下命令创建一个名为<tt> tensorflow </tt>的conda环境：
+
+     <pre> C：\> <b> conda create -n tensorflow python = 3.5 </b> </pre>
+
+  3.执行以下命令激活conda环境：
+    <pre>C:\> <b>activate tensorflow</b>
+     (tensorflow)C:\>  # 你的提示应该会不一样 </pre>
+  4.发出相应的命令在您的conda内安装TensorFlow环境。要安装仅限CPU版本的TensorFlow，请输入以下命令：
+
+     <pre>(tensorflow)C:\> <b>pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/windows/cpu/tensorflow-1.2.0rc1-cp35-cp35m-win_amd64.whl</b> </pre>
+
+     要安装TensorFlow的GPU版本，请输入以下命令
+     （单行）：
+     <pre>(tensorflow)C:\> <b>pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/windows/gpu/tensorflow_gpu-1.2.0rc1-cp35-cp35m-win_amd64.whl</b> </pre>
+
+## 验证您的安装
+
+启动一个终端
+
+如果您通过Anaconda安装，请激活您的Anaconda环境。
+
+从你的shell调用python：
+
+<pre>$ <b>python</b></pre>
+
+在python交互式shell中输入以下短程序：
+```python
+>>> import tensorflow as tf
+>>> hello = tf.constant('Hello, TensorFlow!')
+>>> sess = tf.Session()
+>>> print(sess.run(hello))
+```
+
+如果系统输出以下内容，则可以开始写TensorFlow程序：
+
+<pre>Hello, TensorFlow!</pre>
+
+
+如果您是TensorFlow的新手，请参阅 TensorFlow入门教程。
+
+如果系统输出错误信息而不是以上信息，请参阅[常见安装问题]（＃common_installation_problems）。
+
+我们依靠Stack Overflow来记录TensorFlow安装问题及其补救措施。 下表包含Stack Overflow一些常见安装问题的链接。
+如果您遇到错误消息或其他安装问题未列在下表中，请搜索Stack Overflow。 如果Stack Overflow没有显示错误消息，请在Stack Overflow上提出一个新的问题并指定`tensorflow`标签。
+
+<table>
+<tr> <th>Stack Overflow Link</th> <th>Error Message</th> </tr>
+
+<tr>
+  <td><a href="https://stackoverflow.com/q/41007279">41007279</a></td>
+  <td>
+  <pre>[...\stream_executor\dso_loader.cc] Couldn't open CUDA library nvcuda.dll</pre>
+  </td>
+</tr>
+
+<tr>
+  <td><a href="https://stackoverflow.com/q/41007279">41007279</a></td>
+  <td>
+  <pre>[...\stream_executor\cuda\cuda_dnn.cc] Unable to load cuDNN DSO</pre>
+  </td>
+</tr>
+
+<tr>
+  <td><a href="http://stackoverflow.com/q/42006320">42006320</a></td>
+  <td><pre>ImportError: Traceback (most recent call last):
+File "...\tensorflow\core\framework\graph_pb2.py", line 6, in <module>
+from google.protobuf import descriptor as _descriptor
+ImportError: cannot import name 'descriptor'</pre>
+  </td>
+</tr>
+
+<tr>
+  <td><a href="https://stackoverflow.com/q/42011070">42011070</a></td>
+  <td><pre>No module named "pywrap_tensorflow"</pre></td>
+</tr>
+
+<tr>
+  <td><a href="https://stackoverflow.com/q/42217532">42217532</a></td>
+  <td>
+  <pre>OpKernel ('op: "BestSplits" device_type: "CPU"') for unknown op: BestSplits</pre>
+  </td>
+</tr>
+
+<tr>
+  <td><a href="https://stackoverflow.com/q/43134753">43134753</a></td>
+  <td>
+  <pre>The TensorFlow library wasn't compiled to use SSE instructions</pre>
+  </td>
+</tr>
+
+
+</table>
