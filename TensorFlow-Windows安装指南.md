@@ -61,6 +61,7 @@ Native pip将TensorFlow直接安装在您的系统上，而不需要通过虚拟
 采取以下步骤在Anaconda环境中安装TensorFlow：
 
   1.按照[Anaconda下载网站](https://www.continuum.io/downloads) 说明进行操作，下载并安装Anaconda。
+    (经[@lxzheng](https://github.com/lxzheng)测试，也可以使用Miniconda，它仅包含conda和python，而不是完整发行包，使用Miniconda可以减少下载时间，降低磁盘占用空间）
 
   2.执行以下命令创建一个名为<tt> tensorflow </tt>的conda环境：
 
