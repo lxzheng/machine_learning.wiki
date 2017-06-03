@@ -1,3 +1,8 @@
+原文：
+https://github.com/tensorflow/tensorflow/blob/master/tensorflow/docs_src/install/install_windows.md
+
+2017.06.03
+
 # 在Windows上安装TensorFlow
 
 本指南介绍如何在Windows上安装TensorFlow。
@@ -100,7 +105,7 @@ Native pip将TensorFlow直接安装在您的系统上，而不需要通过虚拟
 如果系统输出错误信息而不是以上信息，请参阅[常见安装问题]（＃common_installation_problems）。
 
 我们依靠Stack Overflow来记录TensorFlow安装问题及其补救措施。 下表包含Stack Overflow一些常见安装问题的链接。
-如果您遇到错误消息或其他安装问题未列在下表中，请搜索Stack Overflow。 如果Stack Overflow没有显示错误消息，请在Stack Overflow上提出一个新的问题并指定`tensorflow`标签。
+如果您遇到错误消息或其他安装问题未列在下表中，请搜索Stack Overflow。 如果在Stack Overflow没有找到错误消息，请在Stack Overflow上提出一个新的问题并指定`tensorflow`标签。
 
 <table>
 <tr> <th>Stack Overflow Link</th> <th>Error Message</th> </tr>
