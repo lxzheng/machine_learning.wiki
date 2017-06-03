@@ -30,8 +30,9 @@ https://github.com/tensorflow/tensorflow/blob/master/tensorflow/docs_src/install
 您必须选择安装TensorFlow的机制。 支持的选择如下：
 
  * "native" pip
- * Anaconda
-Native pip将TensorFlow直接安装在您的系统上，而不需要通过虚拟环境。 由于pip本地安装没有封闭在单独的容器中，pip安装可能会干扰
+ * Anaconda ([@lxzheng](https://github.com/lxzheng)推荐使用，不会对系统产生干扰)
+
+Native pip将TensorFlow直接安装在您的系统上，而不使用虚拟环境。 由于pip本地安装没有封闭在单独的容器中，pip安装可能会干扰
 系统上的其他基于Python的安装。 但是，如果你了解pip和你的Python环境，一个pip安装通常只需要一个命令！ 此外，如果你安装pip，用户可以从任何目录运行TensorFlow程序。
 
 在Anaconda中，您可以使用conda创建虚拟环境。但是，在Anaconda内部，我们建议您使用`pip install`命令安装TensorFlow，而不是`conda install`命令。
