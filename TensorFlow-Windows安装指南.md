@@ -2,7 +2,7 @@
 
 本指南介绍如何在Windows上安装TensorFlow。
 
-## 确定哪个TensorFlow要安装
+## 确定要安装哪种类型的TensorFlow
 
 您必须选择以下类型的TensorFlow之一来安装：
 
