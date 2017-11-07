@@ -73,11 +73,11 @@ Native pip将TensorFlow直接安装在您的系统上，而不使用虚拟环境
      (tensorflow)C:\>  # 你的提示应该会不一样 </pre>
   4.发出相应的命令在您的conda内安装TensorFlow环境。要安装仅限CPU版本的TensorFlow，请输入以下命令：
 
-     <pre>(tensorflow)C:\> <b>pip3 install --upgrade tensorflow</b> </pre>
+     <pre>(tensorflow)C:\> <b>pip install --ignore-installed --upgrade tensorflow </b> </pre>
 
      要安装TensorFlow的GPU版本，请输入以下命令
      （单行）：
-     <pre>(tensorflow)C:\> <b>pip3 install --upgrade tensorflow-gpu</b> </pre>
+     <pre>(tensorflow)C:\> <b>pip install --ignore-installed --upgrade tensorflow-gpu</b> </pre>
 
 ## 验证您的安装
 
