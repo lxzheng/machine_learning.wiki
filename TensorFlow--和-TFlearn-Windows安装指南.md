@@ -1,8 +1,10 @@
 原文：
+
 https://github.com/tensorflow/tensorflow/blob/master/tensorflow/docs_src/install/install_windows.md
 
-初稿:2017.06.03
-修改:2017.11.17
+https://tflearn.org/installation/
+
+初稿:2017.06.03; 修改:2017.11.17
 
 # 在Windows上安装TensorFlow
 
