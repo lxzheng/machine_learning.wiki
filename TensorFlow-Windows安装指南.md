@@ -103,6 +103,27 @@ Native pip将TensorFlow直接安装在您的系统上，而不使用虚拟环境
 
 
 如果您是TensorFlow的新手，请参阅 TensorFlow入门教程。
+## 关于curses库出错的解决
+在python交互式shell中输入以下语句：
+```python
+>>> import tflearn
+```
+如果出现以下错误
+```
+import tflearn curses is not supported on this machine (please install/reinstall curses for an optimal experience)
+```
+可以安装curses库解决：
+
+1、如果没安装wheel，首先通过pip命令安装wheel 
+```
+pip3 install wheel
+```
+2、从https://www.lfd.uci.edu/~gohlke/pythonlibs/ 下载curses‑2.2‑cp35‑none‑win_amd64.whl包
+
+3、安装curses
+```
+pip3 curses‑2.2‑cp35‑none‑win_amd64.whl
+```
 
 如果系统输出错误信息而不是以上信息，请参阅[常见安装问题]（＃common_installation_problems）。
 
