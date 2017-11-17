@@ -1,7 +1,8 @@
 原文：
 https://github.com/tensorflow/tensorflow/blob/master/tensorflow/docs_src/install/install_windows.md
 
-2017.06.03
+初稿:2017.06.03
+修改:2017.11.17
 
 # 在Windows上安装TensorFlow
 
@@ -103,16 +104,22 @@ Native pip将TensorFlow直接安装在您的系统上，而不使用虚拟环境
 
 
 如果您是TensorFlow的新手，请参阅 TensorFlow入门教程。
-## 关于curses库出错的解决
+
+## TFlearn安装
+在TensorFlwor安装好之后，TFlearn安装很简单
+```
+pip install tflearn
+```
+测试
 在python交互式shell中输入以下语句：
 ```python
 >>> import tflearn
 ```
-如果出现以下错误
+如果出现以下关于curses库的错误
 ```
 import tflearn curses is not supported on this machine (please install/reinstall curses for an optimal experience)
 ```
-可以安装curses库解决：
+这可以通过安装curses库解决：
 
 1、如果没安装wheel，首先通过pip命令安装wheel 
 ```
@@ -125,6 +132,7 @@ pip3 install wheel
 pip3 curses‑2.2‑cp35‑none‑win_amd64.whl
 ```
 
+## 其他问题
 如果系统输出错误信息而不是以上信息，请参阅[常见安装问题]（＃common_installation_problems）。
 
 我们依靠Stack Overflow来记录TensorFlow安装问题及其补救措施。 下表包含Stack Overflow一些常见安装问题的链接。
