@@ -113,6 +113,10 @@ Jupyter Notebook是一个基于浏览器为基础的在线交互式代码编辑�
 python3 -m pip install --upgrade pip
 python3 -m pip install jupyter
 ```
+运行Jupyter Notebook
+```
+jupyter notebook
+```
 
 ## TFlearn安装
 在TensorFlwor安装好之后，TFlearn安装很简单
