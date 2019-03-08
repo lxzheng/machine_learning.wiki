@@ -107,6 +107,13 @@ Native pip将TensorFlow直接安装在您的系统上，而不使用虚拟环境
 
 如果您是TensorFlow的新手，请参阅 TensorFlow入门教程。
 
+## Jupyter Notebook安装
+Jupyter Notebook是一个基于浏览器为基础的在线交互式代码编辑器，它能够方便的用于python和tensorflow的学习。它的安装很简单
+```
+python3 -m pip install --upgrade pip
+python3 -m pip install jupyter
+```
+
 ## TFlearn安装
 在TensorFlwor安装好之后，TFlearn安装很简单
 ```
