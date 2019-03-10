@@ -21,9 +21,9 @@ https://tflearn.org/installation/
 
 如果您使用本指南介绍的机制之一来安装具有GPU支持的TensorFlow，则系统上必须安装以下NVIDIA软件：
 
-* CUDA®Toolkit 8.0。 有关详细信息，请参阅NVIDIA的文档确保将相关的Cuda %PATH%附加到%PATH%环境变量中，如NVIDIA文档所述。
-* 与CUDA Toolkit 8.0相关的NVIDIA驱动程序。
-* cuDNN v5.1。 有关详细信息，请参阅NVIDIA的文档 。 请注意，cuDNN通常安装在与其他CUDA DLL不同的位置。 确保将您安装cuDNN DLL的目录添加到%PATH%环境变量中。
+* CUDA®Toolkit 9.0以上 有关详细信息，请参阅NVIDIA的文档确保将相关的Cuda %PATH%附加到%PATH%环境变量中，如NVIDIA文档所述。
+* 与CUDA Toolkit 相关的NVIDIA驱动程序 384.x 或更新。
+* cuDNN 7.2 及更高版本 有关详细信息，请参阅NVIDIA的文档 。 请注意，cuDNN通常安装在与其他CUDA DLL不同的位置。 确保将您安装cuDNN DLL的目录添加到%PATH%环境变量中。
 * 具有CUDA Compute Capability 3.0或更高版本的GPU卡。 有关支持的GPU卡的列表，请参阅NVIDIA文档 。
 
 如果您有较早版本的上述软件包，请升级到指定的版本。
